@@ -1,6 +1,6 @@
-# disk-scout
+# DiskScout
 
-[![CI](https://github.com/austin1406/disk-scout/actions/workflows/ci.yml/badge.svg)](https://github.com/austin1406/disk-scout/actions/workflows/ci.yml)
+[![CI](https://github.com/austin1406/DiskScout/actions/workflows/ci.yml/badge.svg)](https://github.com/austin1406/DiskScout/actions/workflows/ci.yml)
 
 A small C++17 command-line tool that scans a folder in parallel and tells you what is using
 your disk, including which dev artifacts (`node_modules`, virtualenvs, caches) you could
